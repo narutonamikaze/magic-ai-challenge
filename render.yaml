@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: vera-context-studio
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /v1/healthz
